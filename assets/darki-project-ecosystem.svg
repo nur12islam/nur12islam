@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 232" role="img" aria-labelledby="title">
+<title id="title">DARKI project ecosystem: StudySphere, MOU and Odysseus</title>
+<style>.flow{animation:flow 7s linear infinite}.dot{animation:pulse 3s ease-in-out infinite}.delay{animation-delay:1s}.delay2{animation-delay:2s}@keyframes flow{to{stroke-dashoffset:-64}}@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.flow,.dot{animation:none}}</style>
+<defs><pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" fill="none" stroke="#30222a" stroke-width=".8"/></pattern><linearGradient id="g"><stop stop-color="#1b1018"/><stop offset="1" stop-color="#0e0c10"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="230" rx="15" fill="#0b090d" stroke="#47242e" stroke-width="2"/>
+<rect x="8" y="8" width="1184" height="216" rx="12" fill="url(#p)" opacity=".5"/>
+<path d="M365 115H435M765 115H835" stroke="#ff456b" stroke-width="2" stroke-dasharray="8 8" class="flow"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f6f3f5">
+<g transform="translate(38 30)">
+<rect width="327" height="170" rx="10" fill="url(#g)" stroke="#a92b48" stroke-width="1.8"/>
+<path d="M0 24V10Q0 0 10 0H142" stroke="#ff456b" stroke-width="3" fill="none"/>
+<text x="20" y="35" font-family="monospace" font-size="15" font-weight="bold" fill="#e27c92">01 / EDUCATION</text>
+<circle cx="302" cy="30" r="5" fill="#ff456b" class="dot"/>
+<text x="20" y="82" font-size="30" font-weight="bold">StudySphere</text>
+<text x="20" y="113" font-size="16" fill="#baa5ae">Academic workspace</text>
+<path d="M20 131H307" stroke="#4a2432"/><text x="20" y="151" font-family="monospace" font-size="14" fill="#ff7896">FLAGSHIP PROJECT</text>
+</g>
+<g transform="translate(435 30)">
+<rect width="330" height="170" rx="10" fill="url(#g)" stroke="#60303e" stroke-width="1.5"/>
+<path d="M0 24V10Q0 0 10 0H142" stroke="#d13b5d" stroke-width="3" fill="none"/>
+<text x="20" y="35" font-family="monospace" font-size="15" font-weight="bold" fill="#e27c92">02 / AUTOMATION</text>
+<circle cx="305" cy="30" r="5" fill="#ff456b" class="dot delay"/>
+<text x="20" y="82" font-size="30" font-weight="bold">MOU</text>
+<text x="20" y="113" font-size="16" fill="#baa5ae">Group companion</text>
+<path d="M20 131H310" stroke="#4a2432"/><text x="20" y="151" font-family="monospace" font-size="14" fill="#ff7896">CROSS-PLATFORM</text>
+</g>
+<g transform="translate(835 30)">
+<rect width="327" height="170" rx="10" fill="url(#g)" stroke="#60303e" stroke-width="1.5"/>
+<path d="M0 24V10Q0 0 10 0H142" stroke="#d13b5d" stroke-width="3" fill="none"/>
+<text x="20" y="35" font-family="monospace" font-size="15" font-weight="bold" fill="#e27c92">03 / AI WORKSPACE</text>
+<circle cx="302" cy="30" r="5" fill="#ff456b" class="dot delay2"/>
+<text x="20" y="82" font-size="30" font-weight="bold">Odysseus</text>
+<text x="20" y="113" font-size="16" fill="#baa5ae">Self-hosted AI tools</text>
+<path d="M20 131H307" stroke="#4a2432"/><text x="20" y="151" font-family="monospace" font-size="14" fill="#ff7896">FORK / DEPLOYMENT</text>
+</g></g></svg>
