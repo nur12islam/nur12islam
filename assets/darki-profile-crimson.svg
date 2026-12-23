@@ -1,6 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
   <title id="title">DARKI — Nur Islam</title>
   <desc id="desc">Black and crimson header introducing DARKI, a developer, designer and student.</desc>
+  <style>
+    .pulse { animation: pulse 3.5s ease-in-out infinite; }
+    .orbit { transform-box: fill-box; transform-origin: center; animation: drift 24s linear infinite; }
+    .sweep { animation: sweep 5s ease-in-out infinite; opacity: .65; }
+    .signal { animation: signal 4s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: .65; } 50% { opacity: 1; } }
+    @keyframes drift { to { transform: rotate(360deg); } }
+    @keyframes sweep { 0%,100% { transform: translateX(0); opacity: .18; } 50% { transform: translateX(500px); opacity: .9; } }
+    @keyframes signal { 0%,100% { opacity: .38; } 50% { opacity: .95; } }
+    @media (prefers-reduced-motion: reduce) { .pulse, .orbit, .sweep, .signal { animation: none; } }
+  </style>
   <defs>
     <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
       <path d="M34 0H0V34" fill="none" stroke="#262127" stroke-width="0.7"/>
@@ -21,19 +32,19 @@
     <path d="M0 0H1200V6H0Z" fill="url(#crimson)"/>
     <path d="M38 32h34M38 32v34M1162 32h-34M1162 32v34M38 328h34M38 328v-34M1162 328h-34M1162 328v-34" fill="none" stroke="#b62a48" stroke-width="2"/>
     <g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace">
-      <circle cx="76" cy="80" r="5" fill="#ee3456"/>
+      <circle cx="76" cy="80" r="5" fill="#ee3456" class="pulse"/>
       <text x="94" y="85" font-size="17" font-weight="700" letter-spacing="2" fill="#d4b9c1">PERSONAL WORKSPACE / 01</text>
       <text x="68" y="182" font-family="Arial, Helvetica, sans-serif" font-size="112" letter-spacing="9" font-weight="900" fill="#f9f6f7">DARKI<tspan fill="#ff365c">.</tspan></text>
-      <path d="M76 208H623" stroke="#742039" stroke-width="1"/>
+      <path d="M76 208H623" stroke="#742039" stroke-width="1"/><path d="M76 208H124" stroke="#ff456b" stroke-width="2" class="sweep"/>
       <text x="76" y="249" font-size="27" font-weight="700" fill="#ededee">NUR ISLAM</text>
       <text x="76" y="284" font-size="16" letter-spacing="1.4" fill="#d2aab3">DEVELOPER / DESIGNER / STUDENT</text>
       <text x="76" y="323" font-size="15" fill="#a9a0a5">BUILD WHAT YOU WISH EXISTED.</text>
     </g>
     <g transform="translate(981 177)">
       <circle r="120" fill="none" stroke="#351823" stroke-width="1"/>
-      <circle r="94" fill="none" stroke="#6b233a" stroke-width="1.3" stroke-dasharray="2 9"/>
+      <circle r="94" fill="none" stroke="#6b233a" stroke-width="1.3" stroke-dasharray="2 9"/><g class="orbit"><circle r="105" fill="none" stroke="#70233a" stroke-width="1.5" stroke-dasharray="60 600" stroke-linecap="round"/><circle cx="105" cy="0" r="4" fill="#ff456b"/><circle cx="-105" cy="0" r="2.5" fill="#f2c4ce"/></g>
       <circle r="70" fill="#180b13" stroke="#ad294b" stroke-width="1.8"/>
-      <path d="M-85 -84L-50 -119H50L85 -84M-85 84L-50 119H50L85 84" fill="none" stroke="#ff365c" stroke-width="2.5"/>
+      <path d="M-85 -84L-50 -119H50L85 -84M-85 84L-50 119H50L85 84" fill="none" stroke="#ff365c" stroke-width="2.5" class="signal"/>
       <path d="M-24 -42H8Q44 -42 44 0T8 42H-24Z" fill="none" stroke="#ff456b" stroke-width="9" stroke-linejoin="round"/>
       <path d="M-40 -55H-29M-40 55H-29" stroke="#f8eff1" stroke-width="3"/>
       <path d="M-121 0H-106M106 0H121M0 -121V-106M0 106V121" stroke="#aa4056" stroke-width="2"/>
