@@ -12,7 +12,19 @@ I build Android apps, web tools and experimental automation projects. I like sof
 
 ---
 
-## 01 / Selected work
+## 01 / Priority projects
+
+<div align="center">
+<img src="./assets/darki-project-ecosystem.svg" alt="StudySphere, MOU and Odysseus: DARKI's three featured projects" width="100%" />
+</div>
+
+| Project | Focus | Find it |
+| :-- | :-- | :-- |
+| **StudySphere** | Academic workspace for students: notes, documents, courses and study organisation. | [Website](https://studysphere.darki.online/) |
+| **MOU** | WhatsApp group companion and spreadsheet-based member management. | [Repository](https://github.com/nur12islam/mou) |
+| **Odysseus** | My fork and deployment of a self-hosted workspace for AI tools and agents. | [Live instance](https://ody.darki.online/) · [Fork](https://github.com/nur12islam/odysseus) |
+
+### Other selected work
 
 | Project | What I'm building |
 | :-- | :-- |
@@ -40,13 +52,25 @@ I build Android apps, web tools and experimental automation projects. I like sof
 | Infrastructure | Git · GitHub · Cloudflare · Render · Linux |
 | Creative work | UI/UX · Graphic design · Video editing |
 
-## 03 / Right now
+## 03 / GitHub activity
+
+<div align="center">
+
+<a href="https://github.com/nur12islam?tab=overview">
+<img src="https://streak-stats.demolab.com/?user=nur12islam&amp;theme=dark&amp;hide_border=true&amp;background=0D0B10&amp;ring=FF365C&amp;fire=FF365C&amp;currStreakLabel=FF456B&amp;sideNums=F6F4F5&amp;currStreakNum=F6F4F5&amp;sideLabels=CAB5BC&amp;dates=9B8790&amp;stroke=46232E&amp;border_radius=12" width="85%" alt="GitHub contribution totals, current streak and longest streak for nur12islam" />
+</a>
+
+[View live GitHub contributions →](https://github.com/nur12islam?tab=overview)
+
+</div>
+
+## 04 / Right now
 
 - Building better tools for students, creators and everyday developers.
 - Learning by shipping and maintaining real projects.
 - Exploring cross-platform development, AI workflows and open-source collaboration.
 
-## 04 / Connect
+## 05 / Connect
 
 - **Portfolio:** [me.darki.online](https://me.darki.online/)
 - **Email:** [nur@darki.online](mailto:nur@darki.online)
